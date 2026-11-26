@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    container_name: university_web
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./university.db:/app/university.db
+    restart: unless-stopped
